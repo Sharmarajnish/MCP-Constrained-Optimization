@@ -6,6 +6,10 @@
 
 A general-purpose Model Context Protocol (MCP) server for solving combinatorial optimization problems with logical and numerical constraints. This server provides a unified interface to multiple optimization solvers, enabling AI assistants to solve complex optimization problems across various domains.
 
+<a href="https://glama.ai/mcp/servers/@Sharmarajnish/MCP-Constrained-Optimization">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Sharmarajnish/MCP-Constrained-Optimization/badge" alt="Constrained Optimization Server MCP server" />
+</a>
+
 ## 🚀 Features
 
 - **Unified Interface**: Single MCP server for multiple optimization backends
